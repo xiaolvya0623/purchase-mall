@@ -5,37 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="e180ed4e-89dc-4698-ab56-e5b27e1bbedb" name="更改" comment="">
-      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-User/src/main/java/com/xiaolv/xluser/config/WebConfig.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-User/src/main/java/com/xiaolv/xluser/constans/UserConstans.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-User/src/main/java/com/xiaolv/xluser/controller/UserController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-User/src/main/java/com/xiaolv/xluser/domain/dto/LoginForm.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-User/src/main/java/com/xiaolv/xluser/domain/dto/RegisterForm.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-User/src/main/java/com/xiaolv/xluser/domain/dto/SendCodeForm.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-User/src/main/java/com/xiaolv/xluser/domain/po/User.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-User/src/main/java/com/xiaolv/xluser/domain/vo/UserVO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-User/src/main/java/com/xiaolv/xluser/mapper/UserMapper.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-User/src/main/java/com/xiaolv/xluser/service/IUserService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-User/src/main/java/com/xiaolv/xluser/service/impl/UserServiceImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-User/src/main/java/com/xiaolv/xluser/utils/RegexPatterns.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-User/src/main/java/com/xiaolv/xluser/utils/RegexUtils.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-User/src/main/resources/application.yml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-User/src/main/resources/bootstrap.yml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-admin-goods/src/main/java/com/xiaolv/xladmingoods/controller/GoodsController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-admin-goods/src/main/java/com/xiaolv/xladmingoods/domain/dto/SeckillStockDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-admin-goods/src/main/java/com/xiaolv/xladmingoods/domain/po/ShopAccountShop.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-admin-goods/src/main/java/com/xiaolv/xladmingoods/service/IShopAccountShopService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-admin-goods/src/main/java/com/xiaolv/xladmingoods/service/IShopService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-admin-goods/src/main/java/com/xiaolv/xladmingoods/util/CacheClient.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-admin-goods/src/main/java/com/xiaolv/xladmingoods/util/RedisIdWorker.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-admin-goods/src/main/java/com/xiaolv/xladmingoods/util/SeckillLuaUtil.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-admin-goods/src/main/java/com/xiaolv/xladmingoods/util/SimpleRedisLock.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-admin-user/src/main/java/com/xiaolv/xladminuser/domain/dto/ShopLoginForm.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-admin-user/src/main/java/com/xiaolv/xladminuser/domain/dto/ShopRegisterForm.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-admin-user/src/main/java/com/xiaolv/xladminuser/domain/dto/ShopSendCodeForm.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-admin-user/src/main/java/com/xiaolv/xladminuser/domain/vo/ShopAccountVO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-common/src/main/java/com/xiaolv/xlcommon/feign/FeignTokenTransInterceptor.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xl-order/src/main/resources/application.yml" afterDir="false" />
+      <changelist_data name="xiaolvya" email="" automatic="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -63,6 +33,11 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="PREVIOUS_COMMIT_AUTHORS">
+      <list>
+        <option value="xiaolvya" />
+      </list>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="MavenImportPreferences">
@@ -209,7 +184,7 @@
       <workItem from="1782273953678" duration="19791000" />
       <workItem from="1782294063792" duration="272000" />
       <workItem from="1782294348750" duration="78000" />
-      <workItem from="1782294477298" duration="23178000" />
+      <workItem from="1782294477298" duration="24009000" />
     </task>
     <servers />
   </component>
