@@ -1,0 +1,7 @@
+server:
+  port: 8084
+  tomcat:
+    threads:
+      max: 1200          # 最大工作线程，核心扩容项
+    accept-count: 1000    # TCP等待队列长度
+    connection-timeout: 3000

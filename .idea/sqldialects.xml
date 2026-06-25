@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/xl-admin-order/src/main/java/com/xiaolv/xladminorder/mapper/SeckillOrderMapper.java" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/xl-admin-order/src/main/java/com/xiaolv/xladminorder/mapper/SeckillRefundOrderMapper.java" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/xl-order/src/main/java/com/xiaolv/xlorder/mapper/SeckillOrderMapper.java" dialect="MySQL" />
+  </component>
+</project>

@@ -1,0 +1,28 @@
+server:
+  port: 8083
+
+spring:
+  config:
+    import: optional:nacos://127.0.0.1:8848
+  rabbitmq:
+    host: 192.168.150.102
+    port: 5672
+    username: xiaolvya
+    password: 123456
+    virtual-host: /
+    publisher-confirm-type: correlated
+    publisher-returns: true
+  cloud:
+    nacos:
+      discovery:
+        enabled: false
+
+feign:
+  client:
+    config:
+      default:
+        loggerLevel: BASIC
+  httpclient:
+    enabled: true
+    max-connections: 200
+    max-connections-per-route: 50

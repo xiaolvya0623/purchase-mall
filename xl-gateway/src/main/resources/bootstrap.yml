@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: xl-gateway
+  cloud:
+    bootstrap:
+      enabled: true
+    nacos:
+      # 注册中心
+      discovery:
+        server-addr: 127.0.0.1:8848
+      # 配置中心
+      config:
+        server-addr: 127.0.0.1:8848
+        file-extension: yaml
+        # 加载公共Redis、数据库等通用配置，支持动态刷新
+        shared-configs:
+          - data-id: mall-common.yaml
+            group: DEFAULT_GROUP
+            refresh: true

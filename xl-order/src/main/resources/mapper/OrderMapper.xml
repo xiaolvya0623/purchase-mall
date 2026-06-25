@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.xiaolv.xlorder.mapper.OrderMapper">
+
+    <!-- 根据订单号+用户id查询订单（仅本人未支付订单） -->
+    <select id="getByOrderNoAndUserId" resultType="com.xiaolv.xlorder.domain.po.Order">
+        SELECT id,order_no,user_id,pay_status,refund_status,total_amount,pay_amount,create_time,update_time
+        FROM `order`
+        WHERE order_no = #{orderNo} AND user_id = #{userId}
+    </select>
+
+    <!-- 更新订单（退款状态修改） -->
+    <update id="updateById">
+        UPDATE `order`
+        SET refund_status = #{order.refundStatus},
+            update_time = NOW()
+        WHERE id = #{order.id}
+    </update>
+
+</mapper>

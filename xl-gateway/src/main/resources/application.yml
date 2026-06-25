@@ -1,0 +1,56 @@
+server:
+  port: 8080  # 网关统一入口端口
+
+spring:
+  cloud:
+    gateway:
+      # 全局跨域（前端必备）
+      globalcors:
+        cors-configurations:
+          '[/**]':
+            allowed-origins: "*"
+            allowed-methods: GET,POST,PUT,DELETE,OPTIONS
+            allowed-headers: "*"
+            allow-credentials: true
+      # 路由规则
+      routes:
+        # C端用户服务
+        - id: xl-user
+          uri: lb://xl-user
+          predicates:
+            - Path=/api/user/**
+        # C端购物车
+        - id: xl-cart
+          uri: lb://xl-cart
+          predicates:
+            - Path=/api/cart/**
+        # C端订单
+        - id: xl-order
+          uri: lb://xl-order
+          predicates:
+            - Path=/api/order/**
+        # C端商品商铺（修复多路径逗号语法，分行写）
+        - id: xl-shop-goods
+          uri: lb://xl-shop-goods
+          predicates:
+            - Path=/api/goods/**
+            - Path=/api/shop/**
+
+        # B端后台用户、权限
+        - id: xl-admin-user
+          uri: lb://xl-admin-user
+          predicates:
+            - Path=/admin/user/**
+            - Path=/admin/role/**
+            - Path=/admin/perm/**
+        # B端商品后台管理
+        - id: xl-admin-goods
+          uri: lb://xl-admin-goods
+          predicates:
+            - Path=/admin/goods/**
+            - Path=/admin/shop/**
+        # B端订单后台管理
+        - id: xl-admin-order
+          uri: lb://xl-admin-order
+          predicates:
+            - Path=/admin/order/**

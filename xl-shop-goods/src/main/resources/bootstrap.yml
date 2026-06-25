@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: xl-shop-goods
+
+  cloud:
+    bootstrap:
+      enabled: true
+    nacos:
+      discovery:
+        server-addr: 127.0.0.1:8848
+      config:
+        server-addr: 127.0.0.1:8848
+        file-extension: yaml
+        shared-configs:
+          - data-id: mall-common.yaml
+            group: DEFAULT_GROUP
+            refresh: true
+
+  rabbitmq:
+    host: 192.168.150.102
+    port: 5672
+    username: xiaolvya
+    password: 123456
+    virtual-host: /
+    publisher-confirm-type: correlated
+    publisher-returns: true
