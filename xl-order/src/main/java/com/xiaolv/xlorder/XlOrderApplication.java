@@ -6,7 +6,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.cloud.openfeign.EnableFeignClients;
 
 @SpringBootApplication
-@EnableFeignClients
+@EnableFeignClients(basePackages = {"com.xiaolv.xlcommon.feign", "com.xiaolv.xlorder.feign"})
 @MapperScan("com.xiaolv.xlorder.mapper")
 public class XlOrderApplication {
 

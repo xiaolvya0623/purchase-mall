@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>吕雨 - 简历</title>
+<style>
+  :root {
+    --primary: #1f6f8b;
+    --primary-light: #e6f4f7;
+    --accent: #00a896;
+    --text: #2b2b2b;
+    --text-light: #5a6a7a;
+    --border: #e1e7ec;
+    --bg: #f7fafc;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    font-size: 14px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    max-width: 820px;
+    margin: 32px auto;
+    background: #fff;
+    box-shadow: 0 4px 24px rgba(30,60,90,.08);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .header {
+    background: linear-gradient(135deg, #1f6f8b 0%, #00a896 100%);
+    color: #fff;
+    padding: 40px 48px 36px;
+    display: flex;
+    align-items: center;
+    gap: 32px;
+  }
+  .avatar-wrap {
+    width: 108px;
+    height: 108px;
+    border-radius: 50%;
+    border: 3px solid rgba(255,255,255,.6);
+    background: rgba(255,255,255,.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 44px;
+    font-weight: 600;
+    letter-spacing: -2px;
+  }
+  .header-right { flex: 1; }
+  .name { font-size: 32px; font-weight: 600; letter-spacing: 2px; }
+  .job-line { font-size: 15px; opacity: .9; margin-top: 4px; }
+  .contact {
+    margin-top: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    font-size: 13px;
+    opacity: .92;
+  }
+  .contact-item { display: flex; align-items: center; gap: 6px; }
+  .contact-item svg { width: 14px; height: 14px; opacity: .85; }
+
+  .sections { padding: 32px 48px; }
+  .section { margin-bottom: 28px; }
+  .section:last-child { margin-bottom: 0; }
+
+  .section-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 14px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid var(--primary-light);
+  }
+  .section-title .dot {
+    width: 6px; height: 6px; border-radius: 50%;
+    background: var(--accent);
+  }
+
+  .edu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 6px;
+  }
+  .edu-school { font-weight: 600; font-size: 15px; color: var(--text); }
+  .edu-major { color: var(--text-light); font-size: 14px; }
+  .edu-time { color: var(--text-light); font-size: 13px; }
+  .course-tags { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag {
+    background: var(--primary-light);
+    color: var(--primary);
+    padding: 2px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+  }
+
+  .skill-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 28px;
+  }
+  @media (max-width: 620px) {
+    .skill-grid { grid-template-columns: 1fr; }
+  }
+  .skill-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .skill-label {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--text);
+  }
+  .skill-bar-wrap {
+    height: 6px;
+    background: var(--border);
+    border-radius: 3px;
+    overflow: hidden;
+  }
+  .skill-bar {
+    height: 100%;
+    background: linear-gradient(90deg, var(--primary), var(--accent));
+    border-radius: 3px;
+    transition: width 1s ease;
+  }
+  .skill-desc { font-size: 13px; color: var(--text-light); }
+
+  .proj-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 4px;
+  }
+  .proj-name { font-weight: 700; font-size: 15px; color: var(--text); }
+  .proj-tag {
+    background: #fff2e8;
+    color: #e77c3c;
+    padding: 2px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 500;
+  }
+  .proj-link {
+    font-size: 13px;
+    color: var(--primary);
+    text-decoration: none;
+  }
+  .proj-link:hover { text-decoration: underline; }
+  .proj-intro {
+    color: var(--text);
+    font-size: 13.5px;
+    margin-top: 8px;
+    line-height: 1.75;
+  }
+  .tech-row {
+    margin-top: 10px;
+    font-size: 12.5px;
+    color: var(--text-light);
+    background: var(--primary-light);
+    padding: 8px 12px;
+    border-radius: 6px;
+  }
+  .tech-row strong { color: var(--primary); }
+
+  .feat-list { margin-top: 14px; }
+  .feat-item {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  .feat-num {
+    flex-shrink: 0;
+    width: 20px; height: 20px;
+    border-radius: 50%;
+    background: var(--primary);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+    margin-top: 1px;
+  }
+  .feat-content { font-size: 13.5px; line-height: 1.75; }
+  .feat-content strong {
+    color: var(--primary);
+    font-weight: 600;
+  }
+
+  .perf-box {
+    margin-top: 14px;
+    background: linear-gradient(135deg, #e6f7f3, #e6f4f7);
+    border: 1px solid #c6e8e1;
+    border-radius: 8px;
+    padding: 12px 16px;
+  }
+  .perf-title {
+    font-weight: 700;
+    font-size: 13.5px;
+    color: var(--primary);
+    margin-bottom: 8px;
+  }
+  .perf-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px 16px;
+  }
+  @media (max-width: 620px) {
+    .perf-row { grid-template-columns: repeat(2, 1fr); }
+  }
+  .perf-kpi {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border-left: 3px solid var(--accent);
+  }
+  .perf-kpi .v { font-size: 18px; font-weight: 700; color: var(--primary); }
+  .perf-kpi .l { font-size: 11.5px; color: var(--text-light); margin-top: 2px; }
+
+  .award-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 20px;
+  }
+  @media (max-width: 620px) {
+    .award-grid { grid-template-columns: 1fr; }
+  }
+  .award-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 12px;
+    background: #fff8e8;
+    border-radius: 6px;
+    font-size: 13px;
+  }
+  .award-item .i { font-size: 20px; }
+  .award-item .n { font-weight: 600; }
+
+  footer {
+    text-align: center;
+    color: var(--text-light);
+    font-size: 12px;
+    padding: 16px 0 24px;
+  }
+
+  .inline-metrics {
+    display: inline-block;
+    background: #fff8e8;
+    color: #b27200;
+    padding: 1px 8px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    margin: 0 2px;
+  }
+</style>
+<body>
+<div class="page">
+
+  <header class="header">
+    <div class="avatar-wrap">吕雨</div>
+    <div class="header-right">
+      <div class="name">吕 雨</div>
+      <div class="job-line">后端开发工程师 · 专注高并发秒杀系统</div>
+      <div class="contact">
+        <div class="contact-item">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-10 10c0 5 6 10 10 10s10-5 10-10A10 10 0 0 0 12 2zm-1 13.5L7 11.5l1.4-1.4L11 13.7l4.6-4.6L17 10.5z"/></svg>
+          2005.08 · 南通
+        </div>
+        <div class="contact-item">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.3 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V19a1 1 0 0 1-1 1A17 17 0 0 1 3 5a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .6 3.6 1 1 0 0 1-.3 1z"/></svg>
+          13732738334
+        </div>
+        <div class="contact-item">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          1373273834@163.com
+        </div>
+        <div class="contact-item">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 1 10 10c0 5-4 8-10 10-6-2-10-5-10-10A10 10 0 0 1 12 2zm-1 6a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-1 4h2v6h-2z"/></svg>
+          github.com/xiaolvya0623
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="sections">
+
+    <!-- 教育背景 -->
+    <div class="section">
+      <div class="section-title"><span class="dot"></span>教育背景</div>
+      <div class="edu-item">
+        <div>
+          <div class="edu-school">南通大学 · 人工智能与计算机学院</div>
+          <div class="edu-major">计算机科学与技术 · 本科</div>
+        </div>
+        <div class="edu-time">2023.09 - 至今</div>
+      </div>
+      <div class="course-tags">
+        <span class="tag">计算机网络</span>
+        <span class="tag">数据结构</span>
+        <span class="tag">MySQL 数据库</span>
+        <span class="tag">操作系统</span>
+        <span class="tag">Java Web</span>
+        <span class="tag">软件工程</span>
+        <span class="tag">计算机组成原理</span>
+      </div>
+    </div>
+
+    <!-- 核心技能 -->
+    <div class="section">
+      <div class="section-title"><span class="dot"></span>核心技能</div>
+      <div class="skill-grid">
+        <div class="skill-item">
+          <div class="skill-label">Java 基础</div>
+          <div class="skill-desc">集合框架 / 多线程(JUC) / 并发编程 / 设计模式</div>
+          <div class="skill-bar-wrap"><div class="skill-bar" style="width:92%"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-label">Spring 全家桶</div>
+          <div class="skill-desc">Spring Boot / Spring Cloud / Nacos / Feign / Gateway</div>
+          <div class="skill-bar-wrap"><div class="skill-bar" style="width:88%"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-label">数据库</div>
+          <div class="skill-desc">MySQL(索引/事务) / MyBatis-Plus / Redis(五种数据结构/Lua/持久化)</div>
+          <div class="skill-bar-wrap"><div class="skill-bar" style="width:85%"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-label">消息中间件</div>
+          <div class="skill-desc">RabbitMQ(Confirm/Return/死信) / 异步削峰 / 可靠投递</div>
+          <div class="skill-bar-wrap"><div class="skill-bar" style="width:80%"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-label">Nginx 运维</div>
+          <div class="skill-desc">七层负载均衡 / 限流(limit_req) / keepalive / 反向代理</div>
+          <div class="skill-bar-wrap"><div class="skill-bar" style="width:78%"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-label">工程化 & 运维</div>
+          <div class="skill-desc">Git / Linux (CentOS7) / Maven / Docker / JMeter 压测</div>
+          <div class="skill-bar-wrap"><div class="skill-bar" style="width:75%"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 项目经验 -->
+    <div class="section">
+      <div class="section-title"><span class="dot"></span>项目经验</div>
+
+      <div class="proj-title-row">
+        <div class="proj-name">purchase-mall · 高并发电商秒杀系统</div>
+        <span class="proj-tag">个人独立开源</span>
+        <a class="proj-link" href="https://github.com/xiaolvya0623/purchase-mall" target="_blank">github.com/xiaolvya0623/purchase-mall</a>
+      </div>
+
+      <div class="proj-intro">
+        独立设计并开发微服务架构电商秒杀系统，针对秒杀瞬时万级并发、超卖、消息丢失、重复下单、分布式数据不一致等线上痛点，采用柔性最终一致性方案。
+        从 Nginx 七层限流 → Redis Lua 原子扣库存 → RabbitMQ 异步削峰 → MySQL 订单落地，构建完整闭环。
+        基于 CentOS7 完成双实例部署，JMeter 压测 500 并发零超时、库存精确扣减、一人一单。
+      </div>
+
+      <div class="tech-row">
+        <strong>技术栈：</strong>
+        Spring Boot 3 · Spring Cloud Alibaba · Nacos · Gateway · Feign
+        · Redis 集群(RedisTemplate + 双库分片) · Lua 脚本
+        · RabbitMQ · MyBatis-Plus · MySQL 8
+        · Nginx(七层 LB + 限流) · CentOS7 · Maven
+      </div>
+
+      <div class="feat-list">
+
+        <div class="feat-item">
+          <div class="feat-num">1</div>
+          <div class="feat-content">
+            <strong>Redis Lua 原子扣库存 + 一人一单分片限流：</strong>
+            设计 Lua 脚本 HINCRBY 原子扣库存（<0 自动回滚）+ SISMEMBER/SADD 一人一单。
+            用户 ID 取模分 32 个分片 × 512 槽，5 级 key 分布降低 Redis Set 大 key 风险。
+            <span class="inline-metrics">3000 库存 100% 精准扣减</span>
+          </div>
+        </div>
+
+        <div class="feat-item">
+          <div class="feat-num">2</div>
+          <div class="feat-content">
+            <strong>MQ 异步削峰 + 内存级零阻塞发送：</strong>
+            RabbitMQ 生产者改成 <strong>ThreadPoolExecutor(64/256, q=10000) 异步 submit</strong>，
+            HTTP 线程只做 Lua eval + LinkedBlockingQueue.offer ≈ 0.3ms 立即返回，
+            MQ convertAndSend 挪到后台线程。
+            配合 Semaphore 信号量(6000) + AtomicInteger INFLIGHT(8000) 双限流防 OOM。
+            rollback 信息从 Redis SET 改 ConcurrentHashMap 内存存储，省 1 次 Redis RT。
+            <span class="inline-metrics">HTTP 关键路径 从 ~3.7ms 降至 ~0.3ms（12× 提升）</span>
+          </div>
+        </div>
+
+        <div class="feat-item">
+          <div class="feat-num">3</div>
+          <div class="feat-content">
+            <strong>RabbitMQ 可靠投递 + 死信补偿：</strong>
+            publisher-confirm correlated + publisher-returns，消息持久化 DeliveryMode=PERSISTENT。
+            投递交换机失败 ConfirmCallback 自动从内存取 [goodsId,userId] 调 Lua refund 回滚库存；
+            队列路由失败 ReturnCallback 记录日志人工补偿。
+            消费端 basic.nack + requeue=false 让失败消息进 TTL 5min 死信队列，
+            死信监听器自动重试（最多 3 次，Redis INCRBY 计次），仍失败则人工兜底。
+          </div>
+        </div>
+
+        <div class="feat-item">
+          <div class="feat-num">4</div>
+          <div class="feat-content">
+            <strong>Nginx 七层负载均衡 + 限流：</strong>
+            CentOS7 部署 Nginx 1.31 epoll，upstream least_conn + keepalive 64 分发到
+            xl-shop-goods 双实例(8084/8085)。
+            limit_req_zone 50000r/s burst=50000 nodelay + limit_conn_zone 32 全局并发，
+            超限返回 JSON {"code":9001} 前端友好提示。
+          </div>
+        </div>
+
+        <div class="feat-item">
+          <div class="feat-num">5</div>
+          <div class="feat-content">
+            <strong>多级缓存 + 幂等拦截：</strong>
+            秒杀列表/详情接口 Redis 5 分钟缓存 + ConcurrentHashMap 3s 本地缓存（Caffeine 风格），
+            秒杀结果接口 send-and-check 模式（buy 请求立即查 Redis Set 返回最终结论，前端不再轮询）。
+            消费端幂等键 seckill:done:{userId}:{goodsId} 拦截 MQ 重复消息。
+          </div>
+        </div>
+
+        <div class="feat-item">
+          <div class="feat-num">6</div>
+          <div class="feat-content">
+            <strong>微服务身份透传：</strong>
+            xl-common 定义 AuthLoginInterceptor 从 Header 取 token 解析 user 信息，
+            存入 ThreadLocal(UserLoginContext)。FeignTokenTransInterceptor 自动为每个 Feign 请求
+            追加相同 Header，下游拦截器重建 Context，全链路无需手动传参。
+          </div>
+        </div>
+
+        <div class="feat-item">
+          <div class="feat-num">7</div>
+          <div class="feat-content">
+            <strong>柔性分布式事务（无 XA）：</strong>
+            秒杀订单靠 Redis 预扣库存 → MQ 异步下单 → MySQL 写库 → 死信重试兜底，
+            保证缓存、数据库、消息最终一致；退款流程 Lua 原子加库存 + SREM 清 Set，
+            商家后台分页隔离本店订单，Feign 远程调用商品服务恢复库存。
+          </div>
+        </div>
+
+        <div class="feat-item">
+          <div class="feat-num">8</div>
+          <div class="feat-content">
+            <strong>多模块工程 & 部署：</strong>
+            单仓库 Maven 聚合：xl-gateway / xl-user / xl-shop-goods / xl-order / xl-admin-user / xl-admin-goods / xl-admin-order。
+            Linux 部署：Azul Zulu JDK17 + Nacos + RabbitMQ + MySQL + Redis ×2（库存分片） + Nginx + Spring Boot fat-jar。
+            前端：Vue 3 + Vite + TypeScript + Tailwind，Nginx 托管 Admin SPA 静态资源。
+          </div>
+        </div>
+
+      </div>
+
+      <div class="perf-box">
+        <div class="perf-title">📊 压测指标（Nginx 双实例 · JMeter / Node.js 异步客户端）</div>
+        <div class="perf-row">
+          <div class="perf-kpi"><div class="v">0.3 ms</div><div class="l">HTTP 关键路径<br>优化前 ~3.7ms</div></div>
+          <div class="perf-kpi"><div class="v">500+</div><div class="l">并发<br>零超时 / 零崩溃</div></div>
+          <div class="perf-kpi"><div class="v">p50 ~ 12ms</div><div class="l">全 loopback 预估<br>含网络 ~140ms</div></div>
+          <div class="perf-kpi"><div class="v">100%</div><div class="l">库存精准 /<br>一人一单</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 技术关键词 -->
+    <div class="section">
+      <div class="section-title"><span class="dot"></span>技术关键词</div>
+      <div class="course-tags" style="gap:8px">
+        <span class="tag">Spring Boot 3</span>
+        <span class="tag">Nacos</span>
+        <span class="tag">Redis 双库分片</span>
+        <span class="tag">Lua 原子脚本</span>
+        <span class="tag">RabbitMQ Confirm/Return</span>
+        <span class="tag">ThreadPoolExecutor 异步</span>
+        <span class="tag">Semaphore 限流</span>
+        <span class="tag">Nginx epoll/limit_req</span>
+        <span class="tag">Gateway Filter</span>
+        <span class="tag">Feign 身份透传</span>
+        <span class="tag">JMeter 压测</span>
+        <span class="tag">CentOS7 部署</span>
+      </div>
+    </div>
+
+    <!-- 在校经历 / 其他 -->
+    <div class="section">
+      <div class="section-title"><span class="dot"></span>其他</div>
+      <div class="award-grid">
+        <div class="award-item"><span class="i">🎓</span><span class="n">CET-4</span><span style="color:#8a8a8a;font-size:12px;margin-left:4px;">2024.12</span></div>
+        <div class="award-item"><span class="i">📚</span><span class="n">Linux C/C++ 编程 · 自学</span><span style="color:#8a8a8a;font-size:12px;margin-left:4px;">2025.01</span></div>
+        <div class="award-item"><span class="i">☕</span><span class="n">《深入理解Java虚拟机》</span><span style="color:#8a8a8a;font-size:12px;margin-left:4px;">读书笔记 50k+ 字</span></div>
+        <div class="award-item"><span class="i">🐧</span><span class="n">Linux 内核 / Git / TCP IP</span><span style="color:#8a8a8a;font-size:12px;margin-left:4px;">长期自学</span></div>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>last updated 2026.06 · built with care · 可接受实习/实习转正</footer>
+</div>
+</body>
+</html>

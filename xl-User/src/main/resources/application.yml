@@ -2,23 +2,12 @@ server:
   port: 8082
 
 # SpringDoc 文档配置
-springdoc:
-  api-docs:
-    enabled: true
-  swagger-ui:
-    persistAuthorization: true
-  # 方式1：yml内置鉴权配置（替代无效的顶层openapi）
-    security-schemes:
-      gatewayToken:
-        type: apiKey
-        in: header
-        name: gateway-token
-    security-requirements:
-      - gatewayToken: []
-
-
-
-
-
-
-
+knife4j:
+  enable: true
+  openapi:
+    title: 用户服务接口文档
+    description: xl-user 前台用户微服务API
+    email: xxx@163.com
+    concat: xiaolv
+    version: 1.0.0
+    terms-of-service-url: http://127.0.0.1:8082

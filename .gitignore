@@ -1,0 +1,65 @@
+# ===== Java / Maven =====
+target/
+*.class
+*.jar
+*.iml
+
+# ===== IDE / Editor =====
+.idea/
+.vscode/
+*.iws
+*.ipr
+*.swp
+
+# ===== Node / Frontend =====
+node_modules/
+dist/
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# ===== Project specific =====
+runs/
+jmeter-test/results/
+jmeter-test/*.jtl
+jmeter-test/*.log
+jmeter-test/userIds.csv
+jmeter-test/enter.txt
+jmeter-test/reload.txt
+
+nginx/logs/
+nginx/lua/
+nginx/nginx.exe
+nginx/nginx.pid
+nginx/nginx.conf
+nginx/conf/
+nginx/html/
+nginx/docs/
+nginx/contrib/
+
+nginx-latest/
+FinalShell-nacos-start.sh
+resume.pdf
+
+# ===== Spring Boot local run logs =====
+login_test.txt
+userlog.txt
+goods.log
+goods.err.log
+gw.log
+gw.err.log
+order.log
+order.err.log
+read\ me.md
+read\ me.md.bak
+
+# ===== Config with local passwords =====
+nacos-decoded.yaml
+mall-common-new.yaml
+bootstrap.yml.bak

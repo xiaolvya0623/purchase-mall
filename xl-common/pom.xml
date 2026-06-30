@@ -27,23 +27,39 @@
             <artifactId>spring-boot-starter</artifactId>
         </dependency>
 
-        <!-- SpringBoot3 适配 jakarta.servlet，替代旧的javax.servlet -->
+        <!-- Spring MVC + 全局异常 @RestControllerAdvice 需要；optional=true 避免传递给 gateway 冲突 WebFlux -->
         <dependency>
-            <groupId>jakarta.servlet</groupId>
-            <artifactId>jakarta.servlet-api</artifactId>
-            <scope>provided</scope>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
+            <optional>true</optional>
         </dependency>
+
+        <!-- SpringValidation（全局异常校验错误信息需要；optional=true） -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-validation</artifactId>
+            <optional>true</optional>
+        </dependency>
+
+        <!-- lombok：已全部改为手写getter/setter，注解处理器不再需要 -->
+
         <!-- SpringBoot3 jakarta 注解包，提供@Resource、@PostConstruct等 -->
         <dependency>
             <groupId>jakarta.annotation</groupId>
             <artifactId>jakarta.annotation-api</artifactId>
             <scope>provided</scope>
         </dependency>
-
-        <!-- lombok 父工程已管理版本，无需写version -->
+        <!-- SpringBoot3 适配 jakarta.servlet，替代旧的javax.servlet（provided 由业务模块提供） -->
         <dependency>
-            <groupId>org.projectlombok</groupId>
-            <artifactId>lombok</artifactId>
+            <groupId>jakarta.servlet</groupId>
+            <artifactId>jakarta.servlet-api</artifactId>
+            <scope>provided</scope>
+        </dependency>
+
+        <!-- Jakarta Validation：GlobalExceptionHandler 校验分支用到；provided=true 避免传递给 gateway -->
+        <dependency>
+            <groupId>jakarta.validation</groupId>
+            <artifactId>jakarta.validation-api</artifactId>
             <scope>provided</scope>
         </dependency>
 
@@ -63,7 +79,7 @@
         <!-- Knife4j OpenAPI3 文档工具，版本由父统一管控 -->
         <dependency>
             <groupId>com.github.xiaoymin</groupId>
-            <artifactId>knife4j-openapi3-spring-boot-starter</artifactId>
+            <artifactId>knife4j-openapi3-jakarta-spring-boot-starter</artifactId>
         </dependency>
         <!-- OpenFeign 远程调用，公共模块放Feign接口必须引入 -->
         <dependency>

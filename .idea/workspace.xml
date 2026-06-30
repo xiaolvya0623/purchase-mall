@@ -6,6 +6,60 @@
   <component name="ChangeListManager">
     <list default="true" id="e180ed4e-89dc-4698-ab56-e5b27e1bbedb" name="更改" comment="">
       <changelist_data name="xiaolvya" email="" automatic="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/AndroidProjectSystem.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/xl-common/src/main/resources/application.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-User/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/xl-User/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-User/src/main/java/com/xiaolv/xluser/XlUserApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/xl-User/src/main/java/com/xiaolv/xluser/XlUserApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-User/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/xl-User/src/main/resources/application.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-User/src/main/resources/bootstrap.yml" beforeDir="false" afterPath="$PROJECT_DIR$/xl-User/src/main/resources/bootstrap.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-User/src/test/java/com/xiaolv/xluser/XlUserApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/xl-User/src/test/java/com/xiaolv/xluser/XlUserApplicationTests.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-admin-goods/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/xl-admin-goods/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-admin-goods/src/main/java/com/xiaolv/xladmingoods/XlAdminGoodsApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/xl-admin-goods/src/main/java/com/xiaolv/xladmingoods/XlAdminGoodsApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-admin-goods/src/main/java/com/xiaolv/xladmingoods/controller/GoodsCategoryController.java" beforeDir="false" afterPath="$PROJECT_DIR$/xl-admin-goods/src/main/java/com/xiaolv/xladmingoods/controller/GoodsCategoryController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-admin-goods/src/main/java/com/xiaolv/xladmingoods/controller/ShopController.java" beforeDir="false" afterPath="$PROJECT_DIR$/xl-admin-goods/src/main/java/com/xiaolv/xladmingoods/controller/ShopController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-admin-goods/src/main/java/com/xiaolv/xladmingoods/service/impl/GoodsCategoryServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/xl-admin-goods/src/main/java/com/xiaolv/xladmingoods/service/impl/GoodsCategoryServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-admin-goods/src/main/java/com/xiaolv/xladmingoods/service/impl/ShopServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/xl-admin-goods/src/main/java/com/xiaolv/xladmingoods/service/impl/ShopServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-admin-goods/src/main/resources/bootstrap.yml" beforeDir="false" afterPath="$PROJECT_DIR$/xl-admin-goods/src/main/resources/bootstrap.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-admin-order/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/xl-admin-order/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-admin-order/src/main/java/com/xiaolv/xladminorder/XlAdminOrderApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/xl-admin-order/src/main/java/com/xiaolv/xladminorder/XlAdminOrderApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-admin-order/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-admin-user/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/xl-admin-user/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-admin-user/src/main/resources/bootstrap.yml" beforeDir="false" afterPath="$PROJECT_DIR$/xl-admin-user/src/main/resources/bootstrap.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-common/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/xl-common/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-common/src/main/java/com/xiaolv/xlcommon/Interceptor/AuthLoginInterceptor.java" beforeDir="false" afterPath="$PROJECT_DIR$/xl-common/src/main/java/com/xiaolv/xlcommon/Interceptor/AuthLoginInterceptor.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-common/src/main/java/com/xiaolv/xlcommon/context/UserLoginContext.java" beforeDir="false" afterPath="$PROJECT_DIR$/xl-common/src/main/java/com/xiaolv/xlcommon/context/UserLoginContext.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-common/src/main/java/com/xiaolv/xlcommon/dto/OrderCreateMsg.java" beforeDir="false" afterPath="$PROJECT_DIR$/xl-common/src/main/java/com/xiaolv/xlcommon/dto/OrderCreateMsg.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-common/src/main/java/com/xiaolv/xlcommon/exception/AuthException.java" beforeDir="false" afterPath="$PROJECT_DIR$/xl-common/src/main/java/com/xiaolv/xlcommon/exception/AuthException.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-common/src/main/java/com/xiaolv/xlcommon/result/Result.java" beforeDir="false" afterPath="$PROJECT_DIR$/xl-common/src/main/java/com/xiaolv/xlcommon/result/Result.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-common/target/classes/com/xiaolv/xlcommon/Interceptor/AuthLoginInterceptor.class" beforeDir="false" afterPath="$PROJECT_DIR$/xl-common/target/classes/com/xiaolv/xlcommon/Interceptor/AuthLoginInterceptor.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-common/target/classes/com/xiaolv/xlcommon/XlCommonApplication.class" beforeDir="false" afterPath="$PROJECT_DIR$/xl-common/target/classes/com/xiaolv/xlcommon/XlCommonApplication.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-common/target/classes/com/xiaolv/xlcommon/config/OpenApiConfig.class" beforeDir="false" afterPath="$PROJECT_DIR$/xl-common/target/classes/com/xiaolv/xlcommon/config/OpenApiConfig.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-common/target/classes/com/xiaolv/xlcommon/config/RabbitConfig.class" beforeDir="false" afterPath="$PROJECT_DIR$/xl-common/target/classes/com/xiaolv/xlcommon/config/RabbitConfig.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-common/target/classes/com/xiaolv/xlcommon/context/UserLoginContext.class" beforeDir="false" afterPath="$PROJECT_DIR$/xl-common/target/classes/com/xiaolv/xlcommon/context/UserLoginContext.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-common/target/classes/com/xiaolv/xlcommon/dto/OrderCreateMsg.class" beforeDir="false" afterPath="$PROJECT_DIR$/xl-common/target/classes/com/xiaolv/xlcommon/dto/OrderCreateMsg.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-common/target/classes/com/xiaolv/xlcommon/exception/AuthException.class" beforeDir="false" afterPath="$PROJECT_DIR$/xl-common/target/classes/com/xiaolv/xlcommon/exception/AuthException.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-common/target/classes/com/xiaolv/xlcommon/result/Result.class" beforeDir="false" afterPath="$PROJECT_DIR$/xl-common/target/classes/com/xiaolv/xlcommon/result/Result.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-gateway/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/xl-gateway/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-gateway/src/main/java/com/xiaolv/xlgateway/filter/AuthorizeFliter.java" beforeDir="false" afterPath="$PROJECT_DIR$/xl-gateway/src/main/java/com/xiaolv/xlgateway/filter/AuthorizeFliter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-gateway/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/xl-gateway/src/main/resources/application.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-gateway/src/main/resources/bootstrap.yml" beforeDir="false" afterPath="$PROJECT_DIR$/xl-gateway/src/main/resources/bootstrap.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-gateway/target/classes/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/xl-gateway/target/classes/application.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-gateway/target/classes/bootstrap.yml" beforeDir="false" afterPath="$PROJECT_DIR$/xl-gateway/target/classes/bootstrap.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-gateway/target/classes/com/xiaolv/xlgateway/GatewayApplication.class" beforeDir="false" afterPath="$PROJECT_DIR$/xl-gateway/target/classes/com/xiaolv/xlgateway/GatewayApplication.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-gateway/target/classes/com/xiaolv/xlgateway/filter/AuthorizeFliter.class" beforeDir="false" afterPath="$PROJECT_DIR$/xl-gateway/target/classes/com/xiaolv/xlgateway/filter/AuthorizeFliter.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-order/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/xl-order/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-order/src/main/java/com/xiaolv/xlorder/XlOrderApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/xl-order/src/main/java/com/xiaolv/xlorder/XlOrderApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-order/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/xl-order/src/main/resources/application.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-order/src/main/resources/bootstrap.yml" beforeDir="false" afterPath="$PROJECT_DIR$/xl-order/src/main/resources/bootstrap.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-shop-goods/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/xl-shop-goods/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-shop-goods/src/main/java/com/xiaolv/xlshopgoods/controller/SeckillController.java" beforeDir="false" afterPath="$PROJECT_DIR$/xl-shop-goods/src/main/java/com/xiaolv/xlshopgoods/controller/SeckillController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xl-shop-goods/src/main/resources/bootstrap.yml" beforeDir="false" afterPath="$PROJECT_DIR$/xl-shop-goods/src/main/resources/bootstrap.yml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -55,46 +109,65 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Maven.purchasemall [clean].executor": "Run",
-    "Maven.purchasemall [compile].executor": "Run",
-    "Maven.purchasemall [install].executor": "Run",
-    "Maven.xl-admin-goods [clean].executor": "Run",
-    "Maven.xl-common [clean].executor": "Run",
-    "Maven.xl-common [compile].executor": "Run",
-    "Maven.xl-common [install].executor": "Run",
-    "Maven.xl-gateway [clean].executor": "Run",
-    "Maven.xl-gateway [compile].executor": "Run",
-    "Maven.xl-order [clean].executor": "Run",
-    "Maven.xl-user [clean].executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RequestMappingsPanelOrder0": "0",
-    "RequestMappingsPanelOrder1": "1",
-    "RequestMappingsPanelWidth0": "75",
-    "RequestMappingsPanelWidth1": "75",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "Spring Boot.GatewayApplication.executor": "Run",
-    "Spring Boot.XlOrderApplication.executor": "Run",
-    "git-widget-placeholder": "master",
-    "last_opened_file_path": "D:/IDEALcode/purchase-mall/xl-admin-goods/src/main/java/com/xiaolv/xladmingoods",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "run.configurations.included.in.services": "true",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;JUnit.XluserApplicationTests.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.purchasemall [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.purchasemall [compile].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.purchasemall [install].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.xl-admin-goods [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.xl-common [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.xl-common [compile].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.xl-common [install].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.xl-gateway [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.xl-gateway [compile].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.xl-order [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.xl-shop-goods [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.xl-user [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.xl-user [compile].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.xl-user [install].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Spring Boot.GatewayApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.XlAdminGoodsApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.XlAdminOrderApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.XlAdminUserApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.XlOrderApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.XlShopGoodsApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.XlUserApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.XluserApplication.executor&quot;: &quot;Run&quot;,
+    &quot;android.gradle.sync.needed&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/IDEALcode/purchase-mall/xl-admin-order/src/main/resources&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;项目&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;run.configurations.included.in.services&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   },
-  "keyToStringList": {
-    "DatabaseDriversLRU": [
-      "mysql"
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;redis&quot;,
+      &quot;mysql&quot;
     ]
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\IDEALcode\purchase-mall\xl-admin-order\src\main\resources" />
       <recent name="D:\IDEALcode\purchase-mall\xl-admin-goods\src\main\java\com\xiaolv\xladmingoods" />
       <recent name="D:\IDEALcode\purchase-mall\xl-common\src\main\java\com\xiaolv\xlcommon" />
       <recent name="D:\IDEALcode\purchase-mall\xl-User\src\main\resources" />
@@ -114,7 +187,22 @@
       </set>
     </option>
   </component>
-  <component name="RunManager" selected="Spring Boot.GatewayApplication">
+  <component name="RunManager" selected="Spring Boot.XlShopGoodsApplication">
+    <configuration name="XluserApplicationTests" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="xl-user" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.xiaolv.xluser.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.xiaolv.xluser" />
+      <option name="MAIN_CLASS_NAME" value="com.xiaolv.xluser.XluserApplicationTests" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="GatewayApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <module name="xl-gateway" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="com.xiaolv.xlgateway.GatewayApplication" />
@@ -157,13 +245,18 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="XlUserApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+    <configuration name="XluserApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <module name="xl-user" />
-      <option name="SPRING_BOOT_MAIN_CLASS" value="com.xiaolv.xluser.XlUserApplication" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.xiaolv.xluser.XluserApplication" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.XluserApplicationTests" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -185,6 +278,17 @@
       <workItem from="1782294063792" duration="272000" />
       <workItem from="1782294348750" duration="78000" />
       <workItem from="1782294477298" duration="24009000" />
+      <workItem from="1782435107085" duration="517000" />
+      <workItem from="1782439058959" duration="1808000" />
+      <workItem from="1782447223232" duration="3643000" />
+      <workItem from="1782632772694" duration="1825000" />
+      <workItem from="1782634621316" duration="3649000" />
+      <workItem from="1782638310053" duration="5601000" />
+      <workItem from="1782645439796" duration="836000" />
+      <workItem from="1782646290686" duration="7869000" />
+      <workItem from="1782692438956" duration="2209000" />
+      <workItem from="1782697900107" duration="824000" />
+      <workItem from="1782710517062" duration="516000" />
     </task>
     <servers />
   </component>
@@ -201,5 +305,9 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
   </component>
 </project>

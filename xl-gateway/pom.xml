@@ -31,6 +31,11 @@
             <groupId>com.alibaba.cloud</groupId>
             <artifactId>spring-cloud-starter-alibaba-nacos-config</artifactId>
         </dependency>
+        <!-- lb:// 服务发现路由必需的 loadbalancer（Spring Cloud Gateway 不再内置） -->
+        <dependency>
+            <groupId>org.springframework.cloud</groupId>
+            <artifactId>spring-cloud-starter-loadbalancer</artifactId>
+        </dependency>
         <!-- 网关专属响应式Redis（仅网关持有，common移除） -->
         <dependency>
             <groupId>org.springframework.boot</groupId>

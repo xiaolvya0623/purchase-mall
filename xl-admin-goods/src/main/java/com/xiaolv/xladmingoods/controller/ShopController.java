@@ -35,7 +35,7 @@ public class ShopController {
             return Result.fail("商铺名称不能为空");
         }
         // 2. 获取当前登录管理员账号ID
-        Long loginAccountId = UserLoginContext.get().getCurrentAdminId();
+        Long loginAccountId = UserLoginContext.getCurrentAdminId();
 
         // 3. 新增商铺
         boolean save = shopService.save(shop);

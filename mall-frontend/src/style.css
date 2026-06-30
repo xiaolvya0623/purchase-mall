@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #app {
+    height: 100%;
+  }
+  body {
+    @apply bg-zinc-50 text-zinc-800 font-sans antialiased;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg text-sm font-medium transition-all;
+  }
+  .btn-primary {
+    @apply btn bg-brand text-white hover:bg-brand-dark active:scale-[0.98];
+  }
+  .btn-danger {
+    @apply btn bg-danger text-white hover:opacity-90;
+  }
+  .btn-ghost {
+    @apply btn bg-white border border-zinc-200 hover:bg-zinc-50;
+  }
+  .card {
+    @apply bg-white rounded-xl shadow-card p-4;
+  }
+  .tag-green {
+    @apply inline-flex items-center px-2 py-0.5 rounded-full text-xs bg-ok/10 text-ok;
+  }
+  .tag-orange {
+    @apply inline-flex items-center px-2 py-0.5 rounded-full text-xs bg-brand/10 text-brand;
+  }
+  .tag-red {
+    @apply inline-flex items-center px-2 py-0.5 rounded-full text-xs bg-danger/10 text-danger;
+  }
+  .tag-gray {
+    @apply inline-flex items-center px-2 py-0.5 rounded-full text-xs bg-zinc-100 text-zinc-600;
+  }
+}
+
+.el-button--primary {
+  --el-button-bg-color: #F97316 !important;
+  --el-button-border-color: #F97316 !important;
+  --el-button-hover-bg-color: #EA580C !important;
+  --el-button-hover-border-color: #EA580C !important;
+}

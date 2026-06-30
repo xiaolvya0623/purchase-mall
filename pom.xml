@@ -35,14 +35,11 @@
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 
         <!-- SpringBoot、SpringCloud、SpringCloudAlibaba 版本配套（适配JDK17） -->
-        <!-- 原：<spring.boot.version>3.1.12</spring.boot.version> -->
         <spring.boot.version>3.1.12</spring.boot.version>
         <spring.cloud.version>2022.0.4</spring.cloud.version>
         <spring.cloud.alibaba.version>2022.0.0.0</spring.cloud.alibaba.version>
 
         <!-- 第三方组件固定版本 -->
-
-
         <mybatis.plus.version>3.5.5</mybatis.plus.version>
         <lombok.version>1.18.30</lombok.version>
         <fastjson2.version>2.0.32</fastjson2.version>
@@ -131,11 +128,11 @@
                 <version>${fastjson2.version}</version>
             </dependency>
 
-            <!-- OpenAPI 接口文档 -->
+            <!-- Knife4j OpenAPI3 适配Jakarta/SpringBoot3（唯一保留，SB3专用） -->
             <dependency>
-                <groupId>org.springdoc</groupId>
-                <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
-                <version>${springdoc.version}</version>
+                <groupId>com.github.xiaoymin</groupId>
+                <artifactId>knife4j-openapi3-jakarta-spring-boot-starter</artifactId>
+                <version>${knife4j.version}</version>
             </dependency>
 
             <!-- MySQL 驱动 -->
@@ -145,6 +142,7 @@
                 <version>${mysql.version}</version>
                 <scope>runtime</scope>
             </dependency>
+
             <!-- Hutool工具类 -->
             <dependency>
                 <groupId>cn.hutool</groupId>
@@ -152,12 +150,6 @@
                 <version>${hutool.version}</version>
             </dependency>
 
-            <!-- Knife4j OpenAPI3 文档 -->
-            <dependency>
-                <groupId>com.github.xiaoymin</groupId>
-                <artifactId>knife4j-openapi3-spring-boot-starter</artifactId>
-                <version>${knife4j.version}</version>
-            </dependency>
         </dependencies>
     </dependencyManagement>
 
@@ -185,7 +177,6 @@
         <pluginManagement>
             <plugins>
                 <!-- SpringBoot 打包插件 -->
-
                 <plugin>
                     <groupId>org.springframework.boot</groupId>
                     <artifactId>spring-boot-maven-plugin</artifactId>

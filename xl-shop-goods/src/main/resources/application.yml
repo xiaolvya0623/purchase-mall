@@ -1,7 +1,48 @@
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://192.168.150.102:3306/mall_c?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&allowMultiQueries=true
+    username: xiaolvya
+    password: 123456
+  data:
+    redis:
+      host: 192.168.150.102
+      port: 6379
+      password: 123456
+      lettuce:
+        pool:
+          max-active: 800
+          max-idle: 200
+          min-idle: 50
+          max-wait: 5000ms
+  rabbitmq:
+    host: 192.168.150.102
+    port: 5672
+    username: xiaolvya
+    password: 123456
+    publisher-confirm-type: correlated
+    publisher-returns: true
+    listener:
+      simple:
+        acknowledge-mode: manual
+        prefetch: 50
+        concurrency: 20
+        max-concurrency: 100
+
 server:
-  port: 8084
   tomcat:
     threads:
-      max: 1200          # 最大工作线程，核心扩容项
-    accept-count: 1000    # TCP等待队列长度
-    connection-timeout: 3000
+      max: 2000
+      min-spare: 200
+    max-connections: 10000
+    accept-count: 2000
+    connection-timeout: 20000
+    keep-alive-timeout: 60000
+    max-http-form-post-size: 2097152
+
+seckill:
+  redis2:
+    host: 192.168.150.102
+    port: 6380
+    password: 123456
+    database: 0

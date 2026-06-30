@@ -19,8 +19,7 @@ import reactor.core.publisher.Mono;
 import java.nio.charset.StandardCharsets;
 import java.time.Duration;
 import java.util.Arrays;
-import java.util.HashSet;
-import java.util.Set;
+import java.util.List;
 
 @Slf4j
 @Component
@@ -28,14 +27,26 @@ import java.util.Set;
 @Order(-1)
 public class AuthorizeFliter implements GlobalFilter {
 
-    private static final Set<String> WHITE_LIST = new HashSet<>(Arrays.asList(
+    private static final List<String> WHITE_PREFIX = Arrays.asList(
             "/api/user/login",
             "/api/user/register",
             "/api/user/sendCode",
+            "/api/user/logout",
+            "/api/goods/list",
+            "/api/goods/",
+            "/api/goods-category/",
+            "/api/shop/list",
+            "/api/shop/",
+            "/api/seckill/list",
+            "/api/seckill/",
+            "/captcha/",
+            "/upload",
+            "/admin/user/login",
+            "/admin/user/register",
+            "/admin/user/sendCode",
             "/admin/shop/login",
             "/admin/shop/register",
-            "/admin/shop/sendCode"
-    ));
+            "/admin/shop/sendCode");
 
     private static final String USER_LOGIN_PREFIX = "login:user:";
     private static final String ADMIN_LOGIN_PREFIX = "login:admin:";
@@ -52,11 +63,17 @@ public class AuthorizeFliter implements GlobalFilter {
         private String roleId;
         private String shopId;
 
-        public void setAdminId(String adminId) { this.adminId = adminId; }
+        public void setAdminId(String adminId) {
+            this.adminId = adminId;
+        }
 
-        public void setRoleId(String roleId) { this.roleId = roleId; }
+        public void setRoleId(String roleId) {
+            this.roleId = roleId;
+        }
 
-        public void setShopId(String shopId) { this.shopId = shopId; }
+        public void setShopId(String shopId) {
+            this.shopId = shopId;
+        }
     }
 
     @Override
@@ -66,9 +83,11 @@ public class AuthorizeFliter implements GlobalFilter {
         String path = request.getPath().value();
         boolean isAdminPath = path.startsWith("/admin/");
 
-        // 白名单直接放行
-        if (WHITE_LIST.contains(path)) {
-            return chain.filter(exchange);
+        // 白名单前缀匹配放行（公开浏览 + 登录注册验证码 + 商家登录）
+        for (String prefix : WHITE_PREFIX) {
+            if (path.startsWith(prefix)) {
+                return chain.filter(exchange);
+            }
         }
 
         String token = request.getHeaders().getFirst("gateway-token");
@@ -79,7 +98,7 @@ public class AuthorizeFliter implements GlobalFilter {
             ServerHttpRequest.Builder reqBuilder = request.mutate()
                     .header("mock-user-id", testMockUid)
                     .header("is-admin", "0");
-            if(StrUtil.isNotBlank(mockShopId)){
+            if (StrUtil.isNotBlank(mockShopId)) {
                 reqBuilder.header("mock-shop-id", mockShopId);
             }
             ServerHttpRequest newReq = reqBuilder.build();
@@ -138,7 +157,7 @@ public class AuthorizeFliter implements GlobalFilter {
                             }
                         }
                         String userKey = USER_LOGIN_PREFIX + token;
-                        return reactiveRedisTemplate.expire(userKey,Duration.ofMinutes(TOKEN_REFRESH_MIN))
+                        return reactiveRedisTemplate.expire(userKey, Duration.ofMinutes(TOKEN_REFRESH_MIN))
                                 .then(Mono.just(exchange))
                                 .map(ex -> {
                                     ServerHttpRequest newReq = ex.getRequest().mutate()

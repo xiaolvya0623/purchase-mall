@@ -30,7 +30,7 @@ public class GoodsCategoryController {
     @Operation(summary = "新增分类", description = "自动绑定当前登录管理员所属商铺，仅本店可见")
     public Result save(@RequestBody GoodsCategory category) {
         // 1. 获取当前登录商铺ID
-        Long currentShopId = UserLoginContext.get().getCurrentShopId();
+        Long currentShopId = UserLoginContext.getCurrentShopId();
 
         // 2. 基础参数校验
         if (category == null || !StringUtils.hasText(category.getCategoryName())) {
